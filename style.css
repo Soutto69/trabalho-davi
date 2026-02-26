@@ -1,0 +1,91 @@
+body{
+    /*tira as margens*/
+    margin: 0;
+    background-color: rgb(54, 82, 67);
+}
+/* estilo do cabeçalho */
+header {
+    background-color: rgb(54, 82, 67);
+    color: rgb(225, 216, 250);
+    /*coloca os itens na msm linha*/
+    display: flex;
+    justify-content: space-around;
+    padding: 1em;
+    /* permitr quebras em telas pequenas*/
+    flex-wrap: wrap;
+}
+.logo {
+    font-size: 2em;
+    font-weight: bold;
+    color: rgb(185, 239, 189);
+}
+nav a {
+    color: rgb(185, 239, 189);
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+}
+.banner {
+    background: url(/img/Logo\ para\ Pousada\ Elegante\ Creme\ e\ Verde\ \(1\).png) center/cover;
+    height: 660px;
+    display: flex;
+    align-items: center;     
+}
+.section-title {
+    font-size: 2em;
+    padding: 20px;
+    font-family: "Bungee", sans-serif;
+    color: rgb(185, 239, 189);
+}
+.movie-grid {
+    display: grid;
+    /* colunas adaptaveis com minimo 400px*/
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr) );
+    gap: 20px;
+    padding: 0 20px 40px;
+   
+}
+/*filme*/
+.movie-card {
+    color: rgb(54, 82, 66);
+    background-color: rgb(185, 239, 189);
+    border-radius: 10px;
+    text-align: center;
+    /*posicionar o hate*/
+    position: relative;
+    overflow: hidden;
+}
+/* imagem do filme */
+.movie-card img {
+    height: 400px;
+    width: 100%; /* ocupa a largura total */
+    /* ocupa todo o espaço */
+    object-fit: cover;
+}
+/* titulo do filme */
+.movie-card h3 {
+    font-size: 1.1em;
+    margin: 10px 0 5px;
+}
+/* nota do filme */
+.rating {
+    /* posicionar em relação ao cartao */
+    position: absolute;
+    /* distancia do topo do cartao */
+    top: 10px;
+    /* distancia da esquerda do cartao */
+    left: 10px;
+    background-color: rgba(249, 237, 197, 0.886);
+    color: rgb(54, 82, 66);
+    padding: 5px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 1em;
+}
+/* ano do filme */
+.movie-card span {
+    display: block;
+    font-size: 1em;
+    color: rgb(139, 137, 170);
+    margin-bottom: 10px;
+}
